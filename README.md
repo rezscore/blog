@@ -4,6 +4,8 @@ The full source of [blog.rezscore.com](https://blog.rezscore.com/). Every post i
 
 ## Posts
 
+- [Your best result is in bullet eight](https://blog.rezscore.com/your-best-result-is-in-bullet-eight/) &middot; [source](content/your-best-result-is-in-bullet-eight.md)
+- [See which lines make your resume read as AI-written](https://blog.rezscore.com/see-which-lines-make-your-resume-read-as-ai-written/) &middot; [source](content/see-which-lines-make-your-resume-read-as-ai-written.md)
 - [Job Matcher: stop applying into the void](https://blog.rezscore.com/job-matching-find-and-tailor/) &middot; [source](content/job-matching-find-and-tailor.md)
 - [RezScore Spotlight: we introduce job seekers to recruiters on LinkedIn](https://blog.rezscore.com/rezscore-spotlight/) &middot; [source](content/rezscore-spotlight.md)
 - [Software engineer resume tips for 2026: what 500 real resumes get wrong](https://blog.rezscore.com/software-engineer-resume-2026/) &middot; [source](content/software-engineer-resume-2026.md)
@@ -62,7 +64,8 @@ The full source of [blog.rezscore.com](https://blog.rezscore.com/). Every post i
 
 ## Dev log (building in public)
 
-- [The first sale came from an email written for one person](https://blog.rezscore.com/dev/dev-the-first-sale-came-from-an-email-written-for-one-person/) &middot; [source](content/dev-the-first-sale-came-from-an-email-written-for-one-person.md)
+- [We could not check for AI watermarks, so we built a spam filter for resumes](https://blog.rezscore.com/dev/dev-a-spam-filter-for-ai-written-resumes/) &middot; [source](content/dev-a-spam-filter-for-ai-written-resumes.md)
+- [We moved a link and our own emails became strangers](https://blog.rezscore.com/dev/dev-we-moved-a-link-and-our-own-emails-became-strangers/) &middot; [source](content/dev-we-moved-a-link-and-our-own-emails-became-strangers.md)
 - [The rewrite in your inbox has to exist in the app](https://blog.rezscore.com/dev/dev-the-rewrite-in-your-inbox/) &middot; [source](content/dev-the-rewrite-in-your-inbox.md)
 - [The bug hiding in "yes, please"](https://blog.rezscore.com/dev/dev-the-bug-hiding-in-yes-please/) &middot; [source](content/dev-the-bug-hiding-in-yes-please.md)
 - [The chatbot kept talking after the API balance hit zero](https://blog.rezscore.com/dev/dev-the-chatbot-kept-talking-after-the-api-balance-hit-zero/) &middot; [source](content/dev-the-chatbot-kept-talking-after-the-api-balance-hit-zero.md)
