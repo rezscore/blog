@@ -4,6 +4,9 @@ The full source of [blog.rezscore.com](https://blog.rezscore.com/). Every post i
 
 ## Posts
 
+- [1 resume in 7 names an AI tool. Almost none show the part employers test.](https://blog.rezscore.com/ai-on-your-resume-show-the-check/) &middot; [source](content/ai-on-your-resume-show-the-check.md)
+- [Nobody has measured how many applicants software rejects before a human looks](https://blog.rezscore.com/how-many-applicants-software-rejects-before-a-human-looks/) &middot; [source](content/how-many-applicants-software-rejects-before-a-human-looks.md)
+- [Most resumes are now written by AI](https://blog.rezscore.com/most-resumes-are-now-written-by-ai/) &middot; [source](content/most-resumes-are-now-written-by-ai.md)
 - [Your best result is in bullet eight](https://blog.rezscore.com/your-best-result-is-in-bullet-eight/) &middot; [source](content/your-best-result-is-in-bullet-eight.md)
 - [See which lines make your resume read as AI-written](https://blog.rezscore.com/see-which-lines-make-your-resume-read-as-ai-written/) &middot; [source](content/see-which-lines-make-your-resume-read-as-ai-written.md)
 - [Job Matcher: stop applying into the void](https://blog.rezscore.com/job-matching-find-and-tailor/) &middot; [source](content/job-matching-find-and-tailor.md)
