@@ -32,8 +32,6 @@ We use bands instead of a precise percentage on purpose. A number like "73% AI" 
 
 **Your own lines.** Under "Reads like AI" we show the lines from your resume that pushed the reading toward AI, with the phrase that did it highlighted. Under "Reads like you" we show lines that pushed it the other way. These come from your resume and nobody else's.
 
-**A plain warning.** Every result ends with the same note: "This is a likeliness, not proof of who wrote it." It also says how often resumes written before AI tools existed still land in the AI band. In our tests that was about 1 in 100.
-
 ## Why we did not check for a watermark
 
 Anthropic and OpenAI both have ways to mark the text their tools produce. Neither one lets an outside service like ours check for the mark. So we built our own check.

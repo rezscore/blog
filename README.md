@@ -5,6 +5,7 @@ The full source of [blog.rezscore.com](https://blog.rezscore.com/). Every post i
 ## Posts
 
 - [1 resume in 7 names an AI tool. Almost none show the part employers test.](https://blog.rezscore.com/ai-on-your-resume-show-the-check/) &middot; [source](content/ai-on-your-resume-show-the-check.md)
+- [The restaurant job is the best line on a student resume. Most students waste it.](https://blog.rezscore.com/the-best-line-on-a-student-resume/) &middot; [source](content/the-best-line-on-a-student-resume.md)
 - [Nobody has measured how many applicants software rejects before a human looks](https://blog.rezscore.com/how-many-applicants-software-rejects-before-a-human-looks/) &middot; [source](content/how-many-applicants-software-rejects-before-a-human-looks.md)
 - [Most resumes are now written by AI](https://blog.rezscore.com/most-resumes-are-now-written-by-ai/) &middot; [source](content/most-resumes-are-now-written-by-ai.md)
 - [Your best result is in bullet eight](https://blog.rezscore.com/your-best-result-is-in-bullet-eight/) &middot; [source](content/your-best-result-is-in-bullet-eight.md)
