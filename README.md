@@ -68,6 +68,7 @@ The full source of [blog.rezscore.com](https://blog.rezscore.com/). Every post i
 
 ## Dev log (building in public)
 
+- [Our best visitors hit a wall our funnel could not see](https://blog.rezscore.com/dev/dev-our-best-visitors-hit-a-wall-our-funnel-could-not-see/) &middot; [source](content/dev-our-best-visitors-hit-a-wall-our-funnel-could-not-see.md)
 - [We could not check for AI watermarks, so we built a spam filter for resumes](https://blog.rezscore.com/dev/dev-a-spam-filter-for-ai-written-resumes/) &middot; [source](content/dev-a-spam-filter-for-ai-written-resumes.md)
 - [We moved a link and our own emails became strangers](https://blog.rezscore.com/dev/dev-we-moved-a-link-and-our-own-emails-became-strangers/) &middot; [source](content/dev-we-moved-a-link-and-our-own-emails-became-strangers.md)
 - [The rewrite in your inbox has to exist in the app](https://blog.rezscore.com/dev/dev-the-rewrite-in-your-inbox/) &middot; [source](content/dev-the-rewrite-in-your-inbox.md)
